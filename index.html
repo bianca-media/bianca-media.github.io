@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bianca Serepec – UGC creator in Zagreb</title>
+
+<meta name="description" content="UGC for brands. Honest lessons and free tools for new UGC creators. Based in Zagreb, Croatia.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800;900&family=Playfair+Display:ital,wght@1,500&display=swap" rel="stylesheet">
+<style>
+:root{--plum:#2a0e1c;--wine:#5a1830;--pink:#ebb9d0;--cream:#fdf1cd;--lilac:#e9dff5;--blush:#fbeaf2;--ink:#3b1a2a;--mute:#7a5568}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Archivo,system-ui,sans-serif;color:var(--ink);background:linear-gradient(180deg,var(--blush),var(--lilac));line-height:1.55;-webkit-font-smoothing:antialiased}
+.wrap{max-width:560px;margin:0 auto;padding:20px 18px 56px}
+a{color:var(--wine)}
+:focus-visible{outline:3px solid var(--wine);outline-offset:3px}
+.serif{font-family:"Playfair Display",Georgia,serif;font-style:italic;font-weight:500}
+h1,h2,h3{margin:0;line-height:1.05;color:var(--plum);font-weight:900;letter-spacing:-.02em}
+h1{font-size:clamp(2.4rem,11vw,3.4rem);text-align:center;margin:26px 0 14px}
+h2{font-size:1.7rem;margin-bottom:8px}
+h3{font-size:1.2rem}
+p{margin:0 0 12px}
+.btn{display:block;text-align:center;text-decoration:none;font-weight:800;border-radius:999px;padding:17px 22px;font-size:1.05rem;border:0;cursor:pointer;font-family:inherit}
+.btn.main{background:var(--plum);color:#fff}
+.btn.soft{background:var(--pink);color:var(--plum)}
+.btn.line{background:transparent;color:var(--plum);border:2px solid var(--plum)}
+.btn:active{transform:scale(.98)}
+.card{border-radius:28px;padding:24px;margin-top:18px;background:#fffdfc;box-shadow:0 10px 28px rgba(90,24,48,.09)}
+.tag{display:inline-block;font-weight:800;font-size:.8rem;background:var(--cream);color:var(--plum);padding:5px 12px;border-radius:999px;margin-bottom:12px}
+/* hero */
+.status{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;font-weight:600;font-size:.9rem}
+.status span{background:#fff;border-radius:999px;padding:8px 14px;border:1px solid #ecd6e0}
+.dot{display:inline-block;width:9px;height:9px;border-radius:50%;background:#3e8a5a;margin-right:7px}
+.photo{margin:22px auto 0;width:min(78%,300px);background:#fff;padding:10px 10px 38px;border-radius:26px;transform:rotate(-2.5deg);box-shadow:0 18px 40px rgba(90,24,48,.18);position:relative}
+.photo img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:18px;background:var(--pink)}
+.photo .badge{position:absolute;left:-10px;top:14px;background:var(--cream);color:var(--plum);font-weight:900;font-size:.82rem;padding:7px 14px;border-radius:999px;transform:rotate(-4deg)}
+.photo .cap{position:absolute;left:18px;bottom:10px;font-weight:800;font-size:.9rem;color:var(--plum)}
+.lead{text-align:center;font-size:1.08rem;color:var(--mute)}
+.lead b{color:var(--wine)}
+.chips{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:14px 0 20px}
+.chips span{background:#fff;border:1px solid #ecd6e0;border-radius:999px;padding:7px 14px;font-weight:600;font-size:.9rem}
+.sub{text-align:center;font-size:.92rem;color:var(--mute);margin:10px 0 0}
+.cta2{margin-top:10px}
+/* kit */
+.kit{background:linear-gradient(160deg,var(--wine),var(--plum));color:#fff}
+.kit h2{color:#fff}
+.kit .tag{background:var(--cream)}
+.kit ul{list-style:none;padding:0;margin:14px 0 18px}
+.kit li{padding:8px 0 8px 28px;position:relative;border-top:1px solid rgba(255,255,255,.14)}
+.kit li:before{content:"\2713";position:absolute;left:0;color:var(--pink);font-weight:900}
+.kit small{display:block;margin-top:12px;color:#e9c8d8;text-align:center}
+/* rows */
+.row{display:flex;gap:16px;align-items:flex-start}
+.ico{flex:none;width:58px;height:58px;border-radius:18px;display:grid;place-items:center;font-size:1.6rem;background:linear-gradient(145deg,#a58bd1,#7a60b6)}
+.row p{color:var(--mute);margin-bottom:12px}
+.price{font-weight:800;background:var(--pink);color:var(--plum);padding:4px 12px;border-radius:999px;font-size:.85rem;display:inline-block;margin:4px 0 8px}
+.club{background:#f7e2ec}
+.club .ico{background:linear-gradient(145deg,#d37fa6,#b04f7f)}
+.amb{background:linear-gradient(150deg,#f3eefb,#f9e5ee)}
+.amb ul{padding-left:20px;margin:0 0 16px}
+.amb li{margin-bottom:6px}
+/* brands */
+.brands{text-align:center}
+.mail{display:flex;gap:10px;align-items:center;justify-content:space-between;flex-wrap:wrap;background:#fbeaf2;border:2px dashed #cba2b8;border-radius:20px;padding:14px 16px;margin:14px 0 12px}
+.mail b{word-break:break-all;font-size:.98rem}
+.mail button{background:var(--wine);color:#fff;border:0;border-radius:999px;font-weight:800;padding:10px 20px;cursor:pointer;font-family:inherit;font-size:.95rem}
+/* footer */
+footer{background:var(--plum);color:#fff;border-radius:28px;margin-top:22px;padding:30px 24px;text-align:center}
+footer .name{font-size:2.6rem;font-weight:900;color:var(--pink);letter-spacing:-.02em}
+footer .sign{font-size:1.5rem;color:#fff}
+footer ul{list-style:none;padding:0;margin:22px 0 14px;text-align:left}
+footer li{display:flex;justify-content:space-between;gap:10px;padding:11px 0;border-top:1px solid rgba(255,255,255,.14);flex-wrap:wrap}
+footer li a{color:#fff;font-weight:800;text-decoration:none}
+footer li span{color:#cfaabd;font-size:.92rem}
+footer small{color:#cfaabd}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn:active{transform:none}}
+</style>
+</head>
+<body>
+<main class="wrap">
+
+<!-- HERO -->
+<div class="status"><span><i class="dot"></i>Open for brand chats</span><span class="serif">Building with Bianca</span></div>
+
+<div class="photo">
+  <!-- Put your photo in the same folder and name it bianca.jpg -->
+  <img src="bianca.jpg" alt="Bianca Serepec, UGC creator in Zagreb" onerror="this.removeAttribute('src')">
+  <div class="badge">PINAY IN CROATIA</div>
+  <div class="cap">Bianca Serepec · Zagreb</div>
+</div>
+
+<h1>UGC for brands.<br>Honest lessons for <span class="serif">new creators.</span></h1>
+<p class="lead">I'm Bianca, a <b>Filipina UGC creator in Zagreb</b> building BiDa Creatives. Beauty, travel and lifestyle content that feels real.</p>
+<div class="chips"><span>Beauty &amp; lifestyle</span><span>Paid ads, EU + US</span><span>English + basic Croatian</span></div>
+
+<a class="btn main" data-link="kit" href="#kit">Get the free UGC starter kit</a>
+<a class="btn line cta2" href="#brands">I'm a brand: work with me</a>
+<p class="sub">New creator? Start with the kit. Brand? Book a free 15-minute chat.</p>
+
+<!-- FREE KIT + PITCH STUDIO (one card) -->
+<section class="card kit" id="kit">
+  <span class="tag">FREE</span>
+  <h2>UGC Starter Kit <span class="serif">+ Pitch Studio</span></h2>
+  <p>Join my mail club and both land in your inbox.</p>
+  <ul>
+    <li>Your first 5 days as a UGC creator, step by step</li>
+    <li>Pick your niche and film your first video with just a phone</li>
+    <li>Pitch Studio: pitch ideas, a cold email, DM and follow-up in English or Croatian</li>
+    <li>A rate calculator, so you stop guessing your price</li>
+  </ul>
+  <a class="btn soft" data-link="kit" href="#kit">Send me the free kit</a>
+  <small>Pitch Studio is free while I launch it (usually €19). Following me on Instagram and TikTok is optional but really helps.</small>
+</section>
+
+<!-- CALCULATOR -->
+<section class="card">
+  <div class="row">
+    <div class="ico" aria-hidden="true" style="background:linear-gradient(145deg,#e5c978,#b8962f)">&#128184;</div>
+    <div>
+      <h3>UGC Rate Calculator</h3>
+      <span class="price">Free for followers</span>
+      <p>Not sure what to charge? Follow me on Instagram and TikTok @bianca.creativeugc, then comment CALC on my latest post and I'll send you the link.</p>
+      <a class="btn main" href="https://www.instagram.com/bianca.creativeugc">Follow on Instagram</a>
+    </div>
+  </div>
+</section>
+
+<!-- TEMPLATE -->
+<section class="card">
+  <div class="row">
+    <div class="ico" aria-hidden="true">&#128179;</div>
+    <div>
+      <h3>My UGC Portfolio Template</h3>
+      <span class="price">€9.89 founding price · waitlist</span>
+      <p>A Canva template you edit yourself, or a done-for-you portfolio website.</p>
+      <a class="btn line" href="template/">See it and join the waitlist</a>
+    </div>
+  </div>
+</section>
+
+<!-- CLUB -->
+<section class="card club">
+  <div class="row">
+    <div class="ico" aria-hidden="true">&#128101;</div>
+    <div>
+      <h3>UGC Starting Club</h3>
+      <p>A friendly place for new creators on Instagram. No guru talk, just honest steps.</p>
+      <a class="btn main" data-link="club" href="https://www.instagram.com/channel/8G7aPeWU1J617Fag/">Join on Instagram</a>
+    </div>
+  </div>
+</section>
+
+<!-- AMBASSADORS -->
+<section class="card amb">
+  <span class="tag">Only 3 to 5 spots</span>
+  <h2>Creator ambassadors <span class="serif">wanted</span></h2>
+  <p>I'm looking for a few new creators to build with. You get Pitch Studio and the UGC Portfolio Template free, to use, test and grow with.</p>
+  <p><b>In exchange, I ask you to:</b></p>
+  <ul>
+    <li>Share your honest feedback with me</li>
+    <li>Post your portfolio when it's ready</li>
+    <li>Share my free UGC posts to your Story</li>
+  </ul>
+  <a class="btn main" href="mailto:bianca.creativeugc@gmail.com?subject=Creator%20Ambassador%20application&body=Hi%20Bianca%2C%0A%0AI'd%20love%20to%20apply%20as%20a%20Creator%20Ambassador.%20Here%20are%20my%20answers%3A%0A%0A1.%20Name%20and%20Instagram%2FTikTok%20handle%3A%0A2.%20Where%20are%20you%20based%3F%0A3.%20What%20is%20your%20niche%3F%0A4.%20Why%20do%20you%20want%20to%20join%3F%0A5.%20Where%20are%20you%20in%20your%20UGC%20journey%3F%0A6.%20Will%20you%20share%20honest%20feedback%20and%20post%20your%20portfolio%20when%20it's%20ready%3F%0A7.%20Anything%20else%20I%20should%20know%3F">Apply as ambassador</a>
+  <p class="sub">I pick only 3 to 5. Tell me honestly why you'd love to join. Or email <b>bianca.creativeugc@gmail.com</b>.</p>
+</section>
+
+<!-- BRANDS -->
+<section class="card brands" id="brands">
+  <h2>Hey brands, <span class="serif">let's create.</span></h2>
+  <p style="color:var(--mute)">UGC video, paid-ad creatives, organic social, product photography, and English or Croatian voiceovers. Tell me about your product and I reply personally.</p>
+  <a class="btn main" data-link="book" href="https://cal.com/bianca.creativeugc">Book a free 15-minute chat</a>
+  <div class="mail">
+    <b id="email">bianca.creativeugc@gmail.com</b>
+    <button type="button" id="copy">Copy email</button>
+  </div>
+  <!-- Add proof here when ready: a client logo, a result, or a short reel strip -->
+</section>
+
+<footer>
+  <div class="name">Bianca</div>
+  <div class="sign serif">xx, Bianca</div>
+  <ul>
+    <li><a href="https://www.instagram.com/bianca.creativeugc">@bianca.creativeugc</a><span>Instagram: UGC &amp; lifestyle</span></li>
+    <li><a href="https://www.tiktok.com/@bianca.creativeugc">@bianca.creativeugc</a><span>TikTok: brand new</span></li>
+    <li><a href="https://www.instagram.com/bidacreatives.hr">@bidacreatives.hr</a><span>BiDa Creatives</span></li>
+  </ul>
+  <small>Bianca Serepec · Zagreb, Croatia</small>
+</footer>
+</main>
+
+<script>
+/* EDIT YOUR LINKS HERE. Paste your real URLs between the quotes. */
+var LINKS = {
+  kit: "",        // your Kit form or landing page link
+  ambassador: "mailto:bianca.creativeugc@gmail.com?subject=Creator%20Ambassador%20application&body=Hi%20Bianca%2C%0A%0AHere%20are%20my%20answers%3A%0A1.%0A2.%0A3.%0A4.%0A5.%0A6.%0A7."
+};
+document.querySelectorAll("[data-link]").forEach(function(a){
+  var k=a.getAttribute("data-link");
+  if(LINKS[k]){a.href=LINKS[k];if(/^https?:/.test(LINKS[k])){a.target="_blank";a.rel="noopener"}}
+});
+document.getElementById("copy").addEventListener("click",function(){
+  var b=this,t=document.getElementById("email").textContent;
+  function done(m){b.textContent=m;setTimeout(function(){b.textContent="Copy email"},1800)}
+  try{navigator.clipboard.writeText(t).then(function(){done("Copied")},function(){done("Press and hold to copy")})}
+  catch(e){done("Press and hold to copy")}
+});
+</script>
+</body>
+</html>

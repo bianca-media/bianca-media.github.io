@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>UGC Portfolio Template – by Bianca</title>
+
+<meta name="description" content="A UGC portfolio you can edit yourself in Canva, or have built for you. Join the waitlist for founding prices.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800;900&family=Playfair+Display:ital,wght@1,500&display=swap" rel="stylesheet">
+<style>
+:root{--plum:#2a0e1c;--wine:#5a1830;--pink:#ebb9d0;--cream:#fdf1cd;--lilac:#e9dff5;--blush:#fbeaf2;--ink:#3b1a2a;--mute:#7a5568}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Archivo,system-ui,sans-serif;color:var(--ink);background:linear-gradient(180deg,var(--blush),var(--lilac));line-height:1.55;-webkit-font-smoothing:antialiased}
+.wrap{max-width:560px;margin:0 auto;padding:20px 18px 56px}
+a{color:var(--wine)}
+:focus-visible{outline:3px solid var(--wine);outline-offset:3px}
+.serif{font-family:"Playfair Display",Georgia,serif;font-style:italic;font-weight:500}
+h1,h2,h3{margin:0;color:var(--plum);font-weight:900;letter-spacing:-.02em;line-height:1.05}
+h1{font-size:clamp(2.3rem,10.5vw,3.2rem);margin:14px 0 12px}
+h2{font-size:1.65rem;margin-bottom:8px}
+h3{font-size:1.2rem}
+p{margin:0 0 12px}
+.lead{color:var(--mute);font-size:1.05rem}
+.btn{display:block;width:100%;text-align:center;text-decoration:none;font:inherit;font-weight:800;border-radius:999px;padding:16px 20px;font-size:1.02rem;border:0;cursor:pointer}
+.btn.main{background:var(--plum);color:#fff}
+.btn.soft{background:var(--pink);color:var(--plum)}
+.back{font-weight:700;text-decoration:none;font-size:.95rem}
+.story{background:#fffdfc;border-radius:22px;padding:16px 18px;margin:16px 0 0;box-shadow:0 8px 22px rgba(90,24,48,.08);display:flex;gap:14px;align-items:center}
+.story img{width:64px;height:64px;border-radius:18px;object-fit:cover;background:var(--pink);flex:none}
+.story p{margin:0;font-size:.95rem;color:var(--mute)}
+.story b{color:var(--wine)}
+.card{background:#fffdfc;border-radius:28px;padding:24px;margin-top:18px;box-shadow:0 10px 28px rgba(90,24,48,.09)}
+.card.dark{background:linear-gradient(160deg,var(--wine),var(--plum));color:#fff}
+.card.dark h3,.card.dark .price{color:#fff}
+.tag{display:inline-block;font-weight:800;font-size:.8rem;background:var(--cream);color:var(--plum);padding:5px 12px;border-radius:999px;margin-bottom:10px}
+.price{font-size:2.8rem;font-weight:900;color:var(--plum);line-height:1;margin:8px 0 2px}
+.price s{font-size:1.3rem;opacity:.5;margin-right:8px}
+.fine{font-size:.88rem;color:var(--mute);margin:0 0 12px}
+.dark .fine{color:#e9c8d8}
+ul.ticks{list-style:none;padding:0;margin:12px 0 18px}
+ul.ticks li{padding:7px 0 7px 28px;position:relative}
+ul.ticks li:before{content:"\2713";position:absolute;left:0;font-weight:900;color:var(--wine)}
+.dark ul.ticks li:before{color:var(--pink)}
+/* swipe row */
+.sec{margin-top:30px}
+.row{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 18px 14px;margin:0 -18px;scrollbar-width:none}
+.row::-webkit-scrollbar{display:none}
+.d{flex:none;width:min(74%,260px);aspect-ratio:4/5;border-radius:24px;scroll-snap-align:center;padding:16px;position:relative;overflow:hidden;background:var(--b);color:var(--a);box-shadow:0 10px 24px rgba(90,24,48,.14)}
+.pal0{--a:#5a1830;--b:#f9e5ee;--c:#ebb9d0}
+.pal1{--a:#4c3a8a;--b:#ece6f8;--c:#c9b9ee}
+.pal2{--a:#a0426f;--b:#fbe7ef;--c:#e8a6c3}
+.pal3{--a:#6b5316;--b:#fdf1cd;--c:#e5c978}
+.d .h{font-size:.68rem;font-weight:800;letter-spacing:.04em;display:flex;justify-content:space-between;gap:6px}
+.d .h i{font-style:normal;background:#fff;color:var(--plum);border-radius:999px;padding:2px 8px}
+.d .big{font-weight:900;line-height:.92;letter-spacing:-.03em;margin-top:18px}
+.d .nm{font-weight:800;font-size:.85rem;margin-top:8px}
+.d .sm{font-size:.74rem;opacity:.8}
+.d .pill{display:inline-block;background:var(--a);color:#fff;font-size:.7rem;font-weight:800;border-radius:999px;padding:6px 12px;margin-top:10px}
+.ph{position:absolute;background:var(--c) center/cover;border-radius:16px}
+.d1 .big{font-size:2.2rem}.d1 .ph{right:14px;bottom:14px;width:46%;height:42%}
+.d2{background-image:repeating-linear-gradient(90deg,transparent 0 22px,rgba(255,255,255,.55) 22px 44px)}
+.d2 .big{font-size:1.7rem}.d2 .ph{right:12px;bottom:12px;width:44%;height:50%;transform:rotate(3deg);border:5px solid #fff}
+.d3 .big{font-size:1.5rem;margin-top:70px;font-family:"Playfair Display",Georgia,serif;font-style:italic;font-weight:500;line-height:1.05}
+.d3 .ph{left:16px;right:16px;top:44px;height:36%;border-radius:100px 100px 16px 16px}
+.d4{background:var(--a);color:#fff}.d4 .h i{background:var(--c)}
+.d4 .big{font-size:2rem;color:var(--c)}.d4 .ph{right:14px;bottom:14px;width:40%;height:38%}.d4 .pill{background:var(--c);color:var(--plum)}
+.d5 .ph{left:0;top:0;bottom:0;width:48%;border-radius:0}
+.d5 .in{margin-left:50%}.d5 .big{font-size:1.5rem;margin-top:30px}
+.d6 .big{font-size:1.45rem;margin-top:26px}.d6 .ph{left:16px;bottom:16px;width:30%;aspect-ratio:1;border-radius:50%}
+.d6 .nm,.d6 .sm,.d6 .pill{margin-left:36%}.d6 .pill{margin-top:8px}
+.ctl{display:flex;align-items:center;justify-content:center;gap:14px;margin-top:4px}
+.ctl button{width:46px;height:46px;border-radius:50%;border:2px solid #ecd6e0;background:#fff;font-size:1.2rem;font-weight:900;color:var(--wine);cursor:pointer}
+.dots{display:flex;gap:7px}.dots i{width:9px;height:9px;border-radius:50%;background:#dcc4d1}.dots i.on{background:var(--plum)}
+.cnt{text-align:center;font-weight:700;color:var(--mute);font-size:.9rem;margin:8px 0 14px}
+.pals{display:flex;gap:12px;justify-content:center}
+.pals input{position:absolute;opacity:0;pointer-events:none}
+.pals label{width:46px;height:46px;border-radius:50%;border:3px solid #fff;box-shadow:0 0 0 2px #ecd6e0;cursor:pointer}
+.pals input:checked+label{box-shadow:0 0 0 3px var(--plum)}
+.pals input:focus-visible+label{outline:3px solid var(--wine);outline-offset:3px}
+.pals label:nth-of-type(1){background:linear-gradient(135deg,#5a1830 50%,#ebb9d0 50%)}
+.pals label:nth-of-type(2){background:linear-gradient(135deg,#4c3a8a 50%,#c9b9ee 50%)}
+.pals label:nth-of-type(3){background:linear-gradient(135deg,#a0426f 50%,#f6d3e2 50%)}
+.pals label:nth-of-type(4){background:linear-gradient(135deg,#b8962f 50%,#fdf1cd 50%)}
+/* steps */
+ol.steps{list-style:none;counter-reset:s;padding:0;margin:14px 0 0}
+ol.steps li{counter-increment:s;position:relative;padding:0 0 16px 50px}
+ol.steps li:before{content:counter(s);position:absolute;left:0;top:0;width:36px;height:36px;border-radius:50%;background:var(--plum);color:#fff;font-weight:800;display:grid;place-items:center}
+ol.steps b{color:var(--plum)}
+ol.steps span{display:block;color:var(--mute);font-size:.94rem}
+/* form */
+form label.f{display:block;font-weight:700;margin:12px 0 6px;font-size:.95rem}
+form input[type=text],form input[type=email]{width:100%;font:inherit;padding:14px 16px;border:2px solid #ecd6e0;border-radius:16px;background:#fff;color:var(--plum)}
+.opts{display:grid;gap:8px;margin-top:4px}
+.opts input{position:absolute;opacity:0;pointer-events:none}
+.opts label{border:2px solid #ecd6e0;border-radius:16px;padding:12px 14px;font-weight:700;cursor:pointer;background:#fff}
+.opts label small{display:block;font-weight:400;color:var(--mute)}
+.opts input:checked+label{border-color:var(--plum);background:var(--blush)}
+.opts input:focus-visible+label{outline:3px solid var(--wine);outline-offset:2px}
+.msg{display:none;margin-top:14px;background:var(--cream);border-radius:16px;padding:14px;font-weight:600;color:var(--plum)}
+.err{color:#a3213f;font-size:.9rem;margin-top:6px;display:none}
+footer{text-align:center;color:var(--mute);margin-top:26px;font-size:.95rem}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<main class="wrap">
+
+<a class="back" href="../">&larr; Back to Bianca's links</a>
+
+<span class="tag" style="margin-top:18px">COMING SOON · FOUNDING PRICES</span>
+<h1>Build your own custom portfolio <span class="serif">your way.</span></h1>
+<p class="lead">A portfolio that makes brands take you seriously, even with zero clients yet. Edit it yourself in Canva, or I build it for you.</p>
+
+<div class="story">
+  <img src="../bianca.jpg" alt="Bianca" onerror="this.removeAttribute('src')">
+  <p><b>Made by Bianca.</b> Almost 2 years creating UGC, and 15 years creating content while running my e-commerce business in the Philippines and mentoring online sellers.</p>
+</div>
+
+<!-- TWO OPTIONS -->
+<section class="card">
+  <span class="tag">OPTION 1 · EDIT YOURSELF</span>
+  <h3>UGC Portfolio Template for Canva</h3>
+  <div class="price"><s>€20</s>€9.89</div>
+  <p class="fine">Founding price, yours to keep.</p>
+  <ul class="ticks">
+    <li>Ready-made sections: hero, clients, spec work, case studies</li>
+    <li>Change your name, photos, videos and colours</li>
+    <li>Ready to send to brands, even with zero clients</li>
+    <li>Works on phone and laptop, all updates free</li>
+  </ul>
+  <a class="btn main" href="#waitlist" data-pick="canva">Join the waitlist for €9.89</a>
+</section>
+
+<section class="card dark">
+  <span class="tag">OPTION 2 · DONE FOR YOU</span>
+  <h3>Done-for-you portfolio website</h3>
+  <div class="price">€49</div>
+  <p class="fine">Founding price for the first 3 spots, in exchange for an honest review. Then €79.</p>
+  <ul class="ticks">
+    <li>A real website look with a chat box and moving features</li>
+    <li>Your photos, videos, name and story placed for you</li>
+    <li>1 revision included, extra edits €15 each</li>
+    <li>A live link for your bio and pitches, works on phone and laptop</li>
+  </ul>
+  <a class="btn soft" href="#waitlist" data-pick="dfy">Join the waitlist for €49</a>
+</section>
+
+<!-- HERO DESIGNS -->
+<section class="sec">
+  <h2>Six hero designs, <span class="serif">pick your favourite.</span></h2>
+  <p class="fine">This is the first thing a brand sees: your name, photo and niche. Swipe, then tap a colour to try it.</p>
+  <div class="row pal0" id="row" tabindex="0" aria-label="Hero designs, swipe sideways">
+    <div class="d d1"><div class="h">@YOURHANDLE<i>Open for bookings</i></div><div class="big">PORT-<br>FOLIO</div><div class="nm">Your Name</div><div class="sm">UGC creator</div><span class="pill">View my work</span><div class="ph"></div></div>
+    <div class="d d2"><div class="h">@YOURHANDLE<i>Open for bookings</i></div><div class="big">Hey there,<br>I'm <span class="serif">Your Name</span></div><div class="sm" style="margin-top:8px;width:52%">UGC creator based in [your city], making [your niche] content brands actually use.</div><div class="ph"></div></div>
+    <div class="d d3"><div class="h">@YOURHANDLE<i>Open for bookings</i></div><div class="ph"></div><div class="big">Your Name, UGC creator</div><div class="sm">Beauty · Lifestyle · Travel</div></div>
+    <div class="d d4"><div class="h">@YOURHANDLE<i>Open for bookings</i></div><div class="big">UGC that<br>sells.</div><div class="nm">Your Name</div><span class="pill">Work with me</span><div class="ph"></div></div>
+    <div class="d d5"><div class="ph"></div><div class="in"><div class="h">@YOURHANDLE</div><div class="big">Hi, I'm Your Name</div><div class="sm" style="margin-top:8px">[Your niche] UGC creator in [your city]</div><span class="pill">Say hello</span></div></div>
+    <div class="d d6"><div class="h">@YOURHANDLE<i>Open</i></div><div class="big">Your Name</div><div class="ph"></div><div class="nm" style="margin-top:12px">UGC creator</div><div class="sm">[your city]</div><span class="pill">Book me</span></div>
+  </div>
+  <div class="ctl"><button type="button" id="prev" aria-label="Previous design">&larr;</button><div class="dots" id="dots"></div><button type="button" id="next" aria-label="Next design">&rarr;</button></div>
+  <p class="cnt" id="cnt">Design 1 of 6</p>
+  <div class="pals" role="radiogroup" aria-label="Colour palette">
+    <input type="radio" name="pal" id="p0" value="0" checked><label for="p0" title="Wine and pink"></label>
+    <input type="radio" name="pal" id="p1" value="1"><label for="p1" title="Purple"></label>
+    <input type="radio" name="pal" id="p2" value="2"><label for="p2" title="Rose"></label>
+    <input type="radio" name="pal" id="p3" value="3"><label for="p3" title="Gold"></label>
+  </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section class="card">
+  <h2>How done-for-you <span class="serif">works</span></h2>
+  <p class="fine">Nothing goes live until you say so.</p>
+  <ol class="steps">
+    <li><b>Your details</b><span>Name, Instagram or TikTok handle, city, languages, niche, and an email for brands.</span></li>
+    <li><b>Your work</b><span>Send your best photos and videos, even spec work.</span></li>
+    <li><b>Your style</b><span>Pick your hero design and colours.</span></li>
+    <li><b>I build it</b><span>You get a live link to approve, plus 1 revision.</span></li>
+  </ol>
+</section>
+
+<!-- WAITLIST -->
+<section class="card dark" id="waitlist">
+  <h2 style="color:#fff">Want first <span class="serif" style="color:var(--pink)">access?</span></h2>
+  <p class="fine">Join the waitlist for founding prices. One email when it's ready, no spam.</p>
+  <form id="wl" novalidate>
+    <label class="f" for="nm">Your name</label>
+    <input type="text" id="nm" autocomplete="given-name">
+    <label class="f" for="em">Your email</label>
+    <input type="email" id="em" autocomplete="email">
+    <div class="err" id="err">Please add your name and a valid email.</div>
+    <label class="f" for="ig">Instagram or TikTok handle (optional)</label>
+    <input type="text" id="ig" placeholder="@yourhandle">
+    <p class="f" style="font-weight:700;margin:14px 0 6px">Which one do you want?</p>
+    <div class="opts">
+      <input type="radio" name="opt" id="o1" value="Canva template, €9.89 founding" checked><label for="o1">Canva template, €9.89<small>Edit it yourself</small></label>
+      <input type="radio" name="opt" id="o2" value="Done-for-you website, €49 founding"><label for="o2">Done-for-you website, €49<small>First 3 spots, then €79</small></label>
+    </div>
+    <button class="btn soft" type="submit" style="margin-top:18px">Join the waitlist</button>
+    <div class="msg" id="msg">Your email app should open with your details ready. Just press send and you're on the list. Nothing happened? Email <b>bianca.creativeugc@gmail.com</b>.</div>
+  </form>
+</section>
+
+<footer>Questions? DM <a href="https://www.instagram.com/bianca.creativeugc">@bianca.creativeugc</a><br>xx, Bianca</footer>
+</main>
+
+<script>
+/* EDIT HERE. Optional: paste a Kit form link and the button opens it instead of email. */
+var KIT_URL = "";
+var TO = "bianca.creativeugc@gmail.com";
+
+function $(i){return document.getElementById(i)}
+var row=$("row"),cards=row.querySelectorAll(".d"),dots=$("dots"),idx=0;
+cards.forEach(function(){dots.appendChild(document.createElement("i"))});
+function mark(){
+  var c=cards[0].offsetWidth+14,rect=row.getBoundingClientRect(),mid=rect.left+rect.width/2,best=0,bd=1e9;
+  cards.forEach(function(el,i){var r=el.getBoundingClientRect(),d=Math.abs(r.left+r.width/2-mid);if(d<bd){bd=d;best=i}});
+  idx=best;dots.querySelectorAll("i").forEach(function(d,i){d.className=i===idx?"on":""});
+  $("cnt").textContent="Design "+(idx+1)+" of "+cards.length;
+}
+function go(n){n=Math.max(0,Math.min(cards.length-1,n));cards[n].scrollIntoView({behavior:"smooth",inline:"center",block:"nearest"})}
+row.addEventListener("scroll",function(){clearTimeout(row._t);row._t=setTimeout(mark,60)});
+$("prev").onclick=function(){go(idx-1)};$("next").onclick=function(){go(idx+1)};
+row.addEventListener("keydown",function(e){if(e.key==="ArrowRight")go(idx+1);if(e.key==="ArrowLeft")go(idx-1)});
+mark();
+document.querySelectorAll("input[name=pal]").forEach(function(r){r.addEventListener("change",function(){row.className="row pal"+r.value})});
+
+document.querySelectorAll("[data-pick]").forEach(function(a){a.addEventListener("click",function(){$(a.dataset.pick==="dfy"?"o2":"o1").checked=true})});
+
+$("wl").addEventListener("submit",function(e){
+  e.preventDefault();
+  var n=$("nm").value.trim(),m=$("em").value.trim();
+  if(!n||!/^\S+@\S+\.\S+$/.test(m)){$("err").style.display="block";return}
+  $("err").style.display="none";
+  var opt=document.querySelector("input[name=opt]:checked").value,ig=$("ig").value.trim();
+  if(KIT_URL){window.open(KIT_URL,"_blank","noopener")}
+  var body="Hi Bianca,\n\nPlease add me to the Portfolio Template waitlist.\n\nName: "+n+"\nEmail: "+m+"\nHandle: "+(ig||"-")+"\nI want: "+opt+"\n\nThank you!";
+  $("msg").style.display="block";
+  window.location.href="mailto:"+TO+"?subject="+encodeURIComponent("Portfolio Template waitlist")+"&body="+encodeURIComponent(body);
+});
+</script>
+</body>
+</html>
