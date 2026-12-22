@@ -10,7 +10,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800;900&family=Playfair+Display:ital,wght@1,500&display=swap" rel="stylesheet">
 <style>
-:root{--plum:#2a0e1c;--wine:#5a1830;--pink:#ebb9d0;--cream:#fdf1cd;--lilac:#e9dff5;--blush:#fbeaf2;--ink:#3b1a2a;--mute:#7a5568}
+:root{--plum:#3a2029;--wine:#8f4059;--pink:#efc9d1;--cream:#f8eab8;--lilac:#e3ebf0;--blush:#f8ecee;--ink:#3a2029;--mute:#76545f}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{margin:0;font-family:Archivo,system-ui,sans-serif;color:var(--ink);background:linear-gradient(180deg,var(--blush),var(--lilac));line-height:1.55;-webkit-font-smoothing:antialiased}
@@ -24,7 +24,7 @@ h2{font-size:1.7rem;margin-bottom:8px}
 h3{font-size:1.2rem}
 p{margin:0 0 12px}
 .btn{display:block;text-align:center;text-decoration:none;font-weight:800;border-radius:999px;padding:17px 22px;font-size:1.05rem;border:0;cursor:pointer;font-family:inherit}
-.btn.main{background:var(--plum);color:#fff}
+.btn.main{background:var(--wine);color:#fff}
 .btn.soft{background:var(--pink);color:var(--plum)}
 .btn.line{background:transparent;color:var(--plum);border:2px solid var(--plum)}
 .btn:active{transform:scale(.98)}
@@ -32,7 +32,7 @@ p{margin:0 0 12px}
 .tag{display:inline-block;font-weight:800;font-size:.8rem;background:var(--cream);color:var(--plum);padding:5px 12px;border-radius:999px;margin-bottom:12px}
 /* hero */
 .status{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;font-weight:600;font-size:.9rem}
-.status span{background:#fff;border-radius:999px;padding:8px 14px;border:1px solid #ecd6e0}
+.status span{background:#fff;border-radius:999px;padding:8px 14px;border:1px solid #ecd5da}
 .dot{display:inline-block;width:9px;height:9px;border-radius:50%;background:#3e8a5a;margin-right:7px}
 .photo{margin:22px auto 0;width:min(78%,300px);background:#fff;padding:10px 10px 38px;border-radius:26px;transform:rotate(-2.5deg);box-shadow:0 18px 40px rgba(90,24,48,.18);position:relative}
 .photo img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:18px;background:var(--pink)}
@@ -41,41 +41,41 @@ p{margin:0 0 12px}
 .lead{text-align:center;font-size:1.08rem;color:var(--mute)}
 .lead b{color:var(--wine)}
 .chips{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:14px 0 20px}
-.chips span{background:#fff;border:1px solid #ecd6e0;border-radius:999px;padding:7px 14px;font-weight:600;font-size:.9rem}
+.chips span{background:#fff;border:1px solid #ecd5da;border-radius:999px;padding:7px 14px;font-weight:600;font-size:.9rem}
 .sub{text-align:center;font-size:.92rem;color:var(--mute);margin:10px 0 0}
 .cta2{margin-top:10px}
 /* kit */
-.kit{background:linear-gradient(160deg,var(--wine),var(--plum));color:#fff}
+.kit{background:var(--wine);color:#fff}
 .kit h2{color:#fff}
 .kit .tag{background:var(--cream)}
 .kit ul{list-style:none;padding:0;margin:14px 0 18px}
 .kit li{padding:8px 0 8px 28px;position:relative;border-top:1px solid rgba(255,255,255,.14)}
-.kit li:before{content:"\2713";position:absolute;left:0;color:var(--pink);font-weight:900}
-.kit small{display:block;margin-top:12px;color:#e9c8d8;text-align:center}
+.kit li:before{content:"\2713";position:absolute;left:0;color:var(--cream);font-weight:900}
+.kit small{display:block;margin-top:12px;color:#f8e3e8;text-align:center}
 /* rows */
 .row{display:flex;gap:16px;align-items:flex-start}
-.ico{flex:none;width:58px;height:58px;border-radius:18px;display:grid;place-items:center;font-size:1.6rem;background:linear-gradient(145deg,#a58bd1,#7a60b6)}
+.ico{flex:none;width:58px;height:58px;border-radius:18px;display:grid;place-items:center;font-size:1.6rem;background:#cfe0ea}
 .row p{color:var(--mute);margin-bottom:12px}
 .price{font-weight:800;background:var(--pink);color:var(--plum);padding:4px 12px;border-radius:999px;font-size:.85rem;display:inline-block;margin:4px 0 8px}
-.club{background:#f7e2ec}
-.club .ico{background:linear-gradient(145deg,#d37fa6,#b04f7f)}
-.amb{background:linear-gradient(150deg,#f3eefb,#f9e5ee)}
+.club{background:#f3dde2}
+.club .ico{background:#efc9d1}
+.amb{background:#dfeaf1}
 .amb ul{padding-left:20px;margin:0 0 16px}
 .amb li{margin-bottom:6px}
 /* brands */
 .brands{text-align:center}
-.mail{display:flex;gap:10px;align-items:center;justify-content:space-between;flex-wrap:wrap;background:#fbeaf2;border:2px dashed #cba2b8;border-radius:20px;padding:14px 16px;margin:14px 0 12px}
+.mail{display:flex;gap:10px;align-items:center;justify-content:space-between;flex-wrap:wrap;background:#f8ecee;border:2px dashed #cfa3af;border-radius:20px;padding:14px 16px;margin:14px 0 12px}
 .mail b{word-break:break-all;font-size:.98rem}
 .mail button{background:var(--wine);color:#fff;border:0;border-radius:999px;font-weight:800;padding:10px 20px;cursor:pointer;font-family:inherit;font-size:.95rem}
 /* footer */
-footer{background:var(--plum);color:#fff;border-radius:28px;margin-top:22px;padding:30px 24px;text-align:center}
-footer .name{font-size:2.6rem;font-weight:900;color:var(--pink);letter-spacing:-.02em}
-footer .sign{font-size:1.5rem;color:#fff}
+footer{background:var(--pink);color:var(--plum);border-radius:28px;margin-top:22px;padding:30px 24px;text-align:center}
+footer .name{font-size:2.6rem;font-weight:900;color:var(--wine);letter-spacing:-.02em}
+footer .sign{font-size:1.5rem;color:var(--plum)}
 footer ul{list-style:none;padding:0;margin:22px 0 14px;text-align:left}
-footer li{display:flex;justify-content:space-between;gap:10px;padding:11px 0;border-top:1px solid rgba(255,255,255,.14);flex-wrap:wrap}
-footer li a{color:#fff;font-weight:800;text-decoration:none}
-footer li span{color:#cfaabd;font-size:.92rem}
-footer small{color:#cfaabd}
+footer li{display:flex;justify-content:space-between;gap:10px;padding:11px 0;border-top:1px solid rgba(143,64,89,.28);flex-wrap:wrap}
+footer li a{color:var(--plum);font-weight:800;text-decoration:none}
+footer li span{color:#6a4450;font-size:.92rem}
+footer small{color:#6a4450}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn:active{transform:none}}
 </style>
 </head>
@@ -118,7 +118,7 @@ footer small{color:#cfaabd}
 <!-- CALCULATOR -->
 <section class="card">
   <div class="row">
-    <div class="ico" aria-hidden="true" style="background:linear-gradient(145deg,#e5c978,#b8962f)">&#128184;</div>
+    <div class="ico" aria-hidden="true" style="background:#f8eab8">&#128184;</div>
     <div>
       <h3>UGC Rate Calculator</h3>
       <span class="price">Free for followers</span>

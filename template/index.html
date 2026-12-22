@@ -10,7 +10,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800;900&family=Playfair+Display:ital,wght@1,500&display=swap" rel="stylesheet">
 <style>
-:root{--plum:#2a0e1c;--wine:#5a1830;--pink:#ebb9d0;--cream:#fdf1cd;--lilac:#e9dff5;--blush:#fbeaf2;--ink:#3b1a2a;--mute:#7a5568}
+:root{--plum:#3a2029;--wine:#8f4059;--pink:#efc9d1;--cream:#f8eab8;--lilac:#e3ebf0;--blush:#f8ecee;--ink:#3a2029;--mute:#76545f}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{margin:0;font-family:Archivo,system-ui,sans-serif;color:var(--ink);background:linear-gradient(180deg,var(--blush),var(--lilac));line-height:1.55;-webkit-font-smoothing:antialiased}
@@ -25,7 +25,7 @@ h3{font-size:1.2rem}
 p{margin:0 0 12px}
 .lead{color:var(--mute);font-size:1.05rem}
 .btn{display:block;width:100%;text-align:center;text-decoration:none;font:inherit;font-weight:800;border-radius:999px;padding:16px 20px;font-size:1.02rem;border:0;cursor:pointer}
-.btn.main{background:var(--plum);color:#fff}
+.btn.main{background:var(--wine);color:#fff}
 .btn.soft{background:var(--pink);color:var(--plum)}
 .back{font-weight:700;text-decoration:none;font-size:.95rem}
 .story{background:#fffdfc;border-radius:22px;padding:16px 18px;margin:16px 0 0;box-shadow:0 8px 22px rgba(90,24,48,.08);display:flex;gap:14px;align-items:center}
@@ -33,7 +33,7 @@ p{margin:0 0 12px}
 .story p{margin:0;font-size:.95rem;color:var(--mute)}
 .story b{color:var(--wine)}
 .card{background:#fffdfc;border-radius:28px;padding:24px;margin-top:18px;box-shadow:0 10px 28px rgba(90,24,48,.09)}
-.card.dark{background:linear-gradient(160deg,var(--wine),var(--plum));color:#fff}
+.card.dark{background:var(--wine);color:#fff}
 .card.dark h3,.card.dark .price{color:#fff}
 .tag{display:inline-block;font-weight:800;font-size:.8rem;background:var(--cream);color:var(--plum);padding:5px 12px;border-radius:999px;margin-bottom:10px}
 .price{font-size:2.8rem;font-weight:900;color:var(--plum);line-height:1;margin:8px 0 2px}
@@ -96,6 +96,7 @@ form input[type=text],form input[type=email]{width:100%;font:inherit;padding:14p
 .opts{display:grid;gap:8px;margin-top:4px}
 .opts input{position:absolute;opacity:0;pointer-events:none}
 .opts label{border:2px solid #ecd6e0;border-radius:16px;padding:12px 14px;font-weight:700;cursor:pointer;background:#fff}
+.card.dark .opts label,.opts label,#wl .opts label{color:var(--plum)}
 .opts label small{display:block;font-weight:400;color:var(--mute)}
 .opts input:checked+label{border-color:var(--plum);background:var(--blush)}
 .opts input:focus-visible+label{outline:3px solid var(--wine);outline-offset:2px}
